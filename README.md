@@ -13,7 +13,7 @@ Nearly every aspect of nametags can be adjusted: size, outlines, height, icons, 
 
 **[DISCLAIMER](https://raw.githubusercontent.com/GoldenIsAProtogen/GoldensGorillaNametags/main/DISCLAIMER.md)**
 
-Want a mod/userid removed/added? Send me a message: [Contact](https://github.com/GoldenIsAProtogen/GoldensGorillaNametags#contact)<br>
+Want a mod/userid removed/added? Send me a [message](https://github.com/GoldenIsAProtogen/GoldensGorillaNametags#contact).<br>
 \\\ ===== - ===== - ===== //
 
 # Features
@@ -56,9 +56,9 @@ The directory for the fonts is "(GorillaTag Directory)\BepInEx\config\Goldens Mo
 
 # Contact
 // ===== - ===== - ===== \\\\<br>
-Fluxer Server: [link](https://fluxer.gg/rsTpSdXd)<br>
-Discord Server: [link](https://discord.gg/sGyGf6pJnR)
+[Fluxer Server](https://fluxer.gg/rsTpSdXd)<br>
+[Discord Server](https://discord.gg/sGyGf6pJnR)
 
-Fluxer Account: Currently not a feature.<br>
-Discord Account: [link](https://discord.com/users/1556506405912060036)<br>
+Fluxer Account (Currently not a feature.)<br>
+[Discord Account](https://discord.com/users/1556506405912060036)<br>
 \\\ ===== - ===== - ===== //
